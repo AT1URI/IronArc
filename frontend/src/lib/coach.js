@@ -72,7 +72,7 @@ export function canonicalPlan(S) {
   }
 }
 
-/** FNV-1a-ish 64-bit fingerprint. Mirror of hashPlan in api/coach/jobs.js. */
+/** FNV-1a-ish 64-bit fingerprint. Mirror of hashPlan in api/coach/payload.js. */
 export function hashPlan(plan) {
   const canon = JSON.stringify({
     routines: (plan?.routines || []).map(r => [r.id, r.name, r.prog, (r.ex || []).map(e =>
